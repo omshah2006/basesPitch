@@ -27,6 +27,7 @@
 		4AD355F72EA23E17006180F2 /* OutfitPlannerModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AD355F62EA23E17006180F2 /* OutfitPlannerModels.swift */; };
 		4AD355F92EA23F22006180F2 /* BrandTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AD355F82EA23F22006180F2 /* BrandTheme.swift */; };
 		4AD355FB2EA2C71C006180F2 /* SuggestedOutfitView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AD355FA2EA2C71C006180F2 /* SuggestedOutfitView.swift */; };
+		4AD355FD2EA2D5A8006180F2 /* ShoppingSuggestionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AD355FC2EA2D5A8006180F2 /* ShoppingSuggestionsView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -70,6 +71,7 @@
 		4AD355F62EA23E17006180F2 /* OutfitPlannerModels.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = OutfitPlannerModels.swift; sourceTree = "<group>"; };
 		4AD355F82EA23F22006180F2 /* BrandTheme.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = BrandTheme.swift; sourceTree = "<group>"; };
 		4AD355FA2EA2C71C006180F2 /* SuggestedOutfitView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SuggestedOutfitView.swift; sourceTree = "<group>"; };
+		4AD355FC2EA2D5A8006180F2 /* ShoppingSuggestionsView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ShoppingSuggestionsView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -125,6 +127,7 @@
 				4AD355F82EA23F22006180F2 /* BrandTheme.swift */,
 				4AD355F62EA23E17006180F2 /* OutfitPlannerModels.swift */,
 				4AC54A542EA223DA003CCF52 /* ContentView.swift */,
+				4AD355FC2EA2D5A8006180F2 /* ShoppingSuggestionsView.swift */,
 				4AD355F42EA23A6A006180F2 /* ChatView.swift */,
 				4AD355F02EA22E54006180F2 /* OutfitCardView.swift */,
 				4AD355F12EA22E54006180F2 /* UIStyles.swift */,
@@ -302,6 +305,7 @@
 				4AD355FB2EA2C71C006180F2 /* SuggestedOutfitView.swift in Sources */,
 				4AC54A802EA225F5003CCF52 /* ProfileView.swift in Sources */,
 				4AD355F52EA23A6A006180F2 /* ChatView.swift in Sources */,
+				4AD355FD2EA2D5A8006180F2 /* ShoppingSuggestionsView.swift in Sources */,
 				4AC54A7F2EA225F5003CCF52 /* HomeView.swift in Sources */,
 				4AC54A552EA223DA003CCF52 /* ContentView.swift in Sources */,
 				4AD355F92EA23F22006180F2 /* BrandTheme.swift in Sources */,

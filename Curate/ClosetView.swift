@@ -111,6 +111,11 @@ struct ClosetView: View {
                     }
                 }
                 .padding()
+                
+                // Shopping suggestions inline inside scroll
+                ShoppingSuggestionsView()
+                    .padding(.horizontal)
+                    .padding(.bottom)
             }
             .navigationTitle("Closet")
             .toolbar {
